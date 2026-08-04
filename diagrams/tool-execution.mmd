@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant U as "User"
+    participant A as "Java application"
+    participant M as "Model"
+    participant T as "Tool"
+    U->>A: Intent
+    A->>M: Prompt and schemas
+    M-->>A: Proposed call
+    A->>A: Validate and authorise
+    A->>T: Execute
+    T-->>A: Result
+    A->>M: Sanitised result
+    M-->>A: Final draft

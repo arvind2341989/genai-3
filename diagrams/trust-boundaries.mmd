@@ -1,0 +1,7 @@
+flowchart TD
+    U["User content"] --> P["Authentication and policy"]
+    D["Retrieved content"] --> P
+    P --> M["Model"]
+    M --> V["Validation and moderation"]
+    V --> A["Approval for high-impact action"]
+    V --> R["Low-risk response"]

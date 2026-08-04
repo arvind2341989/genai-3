@@ -1,0 +1,8 @@
+flowchart TD
+    D["Approved sources"] --> C["Parse and chunk"]
+    C --> E["Embed"]
+    E --> I["Permission-aware index"]
+    Q["Question"] --> R["Retrieve and rerank"]
+    I --> R
+    R --> G["Grounded generation"]
+    G --> V["Citation and policy validation"]

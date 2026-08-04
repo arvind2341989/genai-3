@@ -1,0 +1,10 @@
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local notes and generated exports
+*.tmp
+*.log
+dist/

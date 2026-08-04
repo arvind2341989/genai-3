@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> Baseline
+    Baseline --> Change
+    Change --> OfflineEval
+    OfflineEval --> Review
+    Review --> Change: fails
+    Review --> Canary: passes
+    Canary --> Monitor
+    Monitor --> Change: regression

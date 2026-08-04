@@ -1,0 +1,7 @@
+flowchart TD
+    UI["Client"] --> ORCH["Java use-case service"]
+    ORCH --> RET["Retrieval port"]
+    ORCH --> MOD["Model port"]
+    ORCH --> TOOL["Tool port"]
+    ORCH --> VAL["Policy and validation"]
+    ORCH -.-> OBS["Observability port"]
